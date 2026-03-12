@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Minzen EV Spares</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f6f8;
+margin:0;
+}
+
+header{
+background:#0f172a;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.search-box{
+text-align:center;
+margin:20px;
+}
+
+input{
+width:40%;
+padding:10px;
+font-size:16px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+table{
+width:95%;
+margin:auto;
+border-collapse:collapse;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+th{
+background:#16a34a;
+color:white;
+padding:12px;
+}
+
+td{
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+background:#f1f5f9;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+background:#0f172a;
+color:white;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<header>
+<h1>MINZEN EV SPARES DATABASE</h1>
+<p>Electric Vehicle Spare Parts Catalogue</p>
+</header>
+
+
+<div class="search-box">
+<input type="text" id="search" placeholder="Search Spare Parts..." onkeyup="searchTable()">
+</div>
+
+
+<table id="partsTable">
+
+<thead>
+<tr>
+<th>Code</th>
+<th>Spare Part Name</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr><td>MEV001</td><td>BRAKE SHOE 110MM TOP QUALITY (WITHOUT SPRING)</td></tr>
+<tr><td>MEV002</td><td>BRAKE SHOE 110MM TOP QUALITY (WITH SPRING)</td></tr>
+<tr><td>MEV003</td><td>BRAKE SHOE 130MM COMMON (WITHOUT SPRING)</td></tr>
+<tr><td>MEV004</td><td>BRAKE SHOE 130MM COMMON (WITH SPRING)</td></tr>
+<tr><td>MEV005</td><td>BRAKE SHOE 130MM BGUASS/OLA (WITHOUT SPRING)</td></tr>
+<tr><td>MEV006</td><td>BRAKE SHOE 130MM BGUASS/OLA (WITH SPRING)</td></tr>
+<tr><td>MEV007</td><td>BRAKE SHOE SPRING FOR 110MM (1 SET)</td></tr>
+<tr><td>MEV008</td><td>BRAKE SHOE SPRING FOR 110MM (1 SET)</td></tr>
+<tr><td>MEV009</td><td>BRAKE SHOE SPRING FOR 130MM (1 SET)</td></tr>
+<tr><td>MEV010</td><td>FRONT BRAKE JAW HOLDER (NYX/OPTIMA) 110MM SIZE</td></tr>
+<tr><td>MEV011</td><td>REAR BRAKE JAW HOLDER (NYX) 110MM SIZE</td></tr>
+<tr><td>MEV012</td><td>REAR BRAKE JAW HOLDER (OPTIMA) 110MM SIZE</td></tr>
+<tr><td>MEV013</td><td>FRONT BRAKE JAW HOLDER (PHOTON) 130MM SIZE</td></tr>
+<tr><td>MEV014</td><td>REAR BRAKE JAW HOLDER (PHOTON) 130MM SIZE</td></tr>
+<tr><td>MEV015</td><td>REAR BRAKE JAW HOLDER (OKINOWA RIDGE) 110MM SIZE</td></tr>
+<tr><td>MEV016</td><td>BRAKE JAW HOLDER CAM SET</td></tr>
+<tr><td>MEV017</td><td>DISC PAD COMMON (HEAVY)</td></tr>
+<tr><td>MEV018</td><td>DISC PAD TYPE-3</td></tr>
+<tr><td>MEV019</td><td>DISC PAD TYPE-5 (MODEL 1)</td></tr>
+<tr><td>MEV020</td><td>DISC PAD TYPE-5 (MODEL 2)</td></tr>
+<tr><td>MEV021</td><td>DISC PAD RACE 40</td></tr>
+<tr><td>MEV022</td><td>QUANTUM BRAKE PADS REAR</td></tr>
+<tr><td>MEV023</td><td>DISC PAD OLA (FRONT)</td></tr>
+<tr><td>MEV024</td><td>DISC PAD OLA (REAR)</td></tr>
+<tr><td>MEV025</td><td>DISC PAD ATHER (FRONT)</td></tr>
+<tr><td>MEV026</td><td>DISC PAD ATHER (REAR)</td></tr>
+<tr><td>MEV027</td><td>DISC PAD TVS ICUBE</td></tr>
+<tr><td>MEV028</td><td>DISC PAD OKINOWA TYPE</td></tr>
+<tr><td>MEV029</td><td>DISC PAD GAURA TYPE</td></tr>
+<tr><td>MEV030</td><td>DISC PAD REVOLT RV400 FRONT</td></tr>
+<tr><td>MEV031</td><td>DISC PAD REVOLT RV400 REAR</td></tr>
+<tr><td>MEV032</td><td>DISC PAD BOUNCE INFINITY FRONT</td></tr>
+<tr><td>MEV033</td><td>DISC PAD BOUNCE INFINITY REAR</td></tr>
+<tr><td>MEV034</td><td>DISC PAD BAJAJ CHETAK</td></tr>
+<tr><td>MEV035</td><td>DISC PAD AMPERE NEXUS</td></tr>
+<tr><td>MEV036</td><td>DISC PAD NEW MODEL</td></tr>
+<tr><td>MEV037</td><td>DISC CALIPER PATTI COMMON TYPE BIG</td></tr>
+<tr><td>MEV038</td><td>DISC CALIPER PATTI COMMON TYPE SMALL</td></tr>
+<tr><td>MEV039</td><td>DISC CALIPER INNER PATTI NEW TYPE</td></tr>
+<tr><td>MEV040</td><td>DISC CALIPER PIN SET</td></tr>
+<tr><td>MEV041</td><td>FRONT DISC CALIPER - COMMON/UNIVERSAL TYPE</td></tr>
+<tr><td>MEV042</td><td>REAR DISC CALIPER - COMMON/UNIVERSAL TYPE</td></tr>
+<tr><td>MEV043</td><td>CALIPER PLATE - COMMON/UNIVERSAL TYPE</td></tr>
+<tr><td>MEV044</td><td>CALIPER PLATE - COMMON/UNIVERSAL TYPE</td></tr>
+<tr><td>MEV045</td><td>FRONT DISC CALIPER - PUREV/VESPA TYPE</td></tr>
+<tr><td>MEV046</td><td>FRONT BRAKE CABLE (48" INCH)</td></tr>
+<tr><td>MEV047</td><td>FRONT BRAKE CABLE (52" INCH)</td></tr>
+<tr><td>MEV048</td><td>FRONT BRAKE CABLE (54" INCH)</td></tr>
+<tr><td>MEV049</td><td>REAR BRAKE CABLE (78" INCH)</td></tr>
+<tr><td>MEV050</td><td>REAR BRAKE CABLE (80" INCH)</td></tr>
+<tr><td>MEV051</td><td>REAR BRAKE CABLE (82" INCH)</td></tr>
+<tr><td>MEV052</td><td>REAR BRAKE CABLE (84" INCH)</td></tr>
+<tr><td>MEV053</td><td>REAR BRAKE CABLE (88" INCH)</td></tr>
+<tr><td>MEV054</td><td>SEAT LOCK CABLE (SMALL)</td></tr>
+<tr><td>MEV055</td><td>SEAT LOCK CABLE (LARGE)</td></tr>
+<tr><td>MEV056</td><td>SEAT LOCK CABLE (HERO PHOTON)</td></tr>
+<tr><td>MEV057</td><td>BRAKE SENSOR WIRE ROUND TYPE</td></tr>
+<tr><td>MEV058</td><td>BRAKE SENSOR WIRE SQUARE TYPE</td></tr>
+<tr><td>MEV059</td><td>BRAKE SENSOR - BRAKE CUT OFF SWITCH</td></tr>
+<tr><td>MEV060</td><td>BRAKE LEVER ASSY NYX SET LEFT/RIGHT</td></tr>
+<tr><td>MEV061</td><td>BRAKE LEVER ASSY NYX IF ONLY LEFT SIDE</td></tr>
+<tr><td>MEV062</td><td>BRAKE LEVER ASSY NYX IF ONLY RIGHT SIDE</td></tr>
+<tr><td>MEV063</td><td>BRAKE LEVER TYPE-2 (OPTIMA CHROME)</td></tr>
+<tr><td>MEV064</td><td>BRAKE LEVER TYPE-2 (OPTIMA BLACK)</td></tr>
+<tr><td>MEV065</td><td>BRAKE LEVER ASSY (PHOTON SET)</td></tr>
+<tr><td>MEV066</td><td>BRAKE LEVER ASSY (PHOTON ONE SIDE)</td></tr>
+<tr><td>MEV067</td><td>BRAKE LEVERS OLA TYPE</td></tr>
+<tr><td>MEV068</td><td>DISC LEVER PUMP FRONT</td></tr>
+<tr><td>MEV069</td><td>DISC LEVER PUMP REAR</td></tr>
+<tr><td>MEV070</td><td>FRONT DISC LEVER ASSEMBLY - COMMON</td></tr>
+<tr><td>MEV071</td><td>REAR DISC LEVER ASSEMBLY - COMMON</td></tr>
+<tr><td>MEV072</td><td>OKAYA LEVER LEFT</td></tr>
+<tr><td>MEV073</td><td>OKAYA LEVER RIGHT</td></tr>
+<tr><td>MEV074</td><td>OKINOWA LEVER SET</td></tr>
+<tr><td>MEV075</td><td>BRAKE LEVERS DISC TYPE 1</td></tr>
+<tr><td>MEV076</td><td>BRAKE LEVERS DISC TYPE 2</td></tr>
+<tr><td>MEV077</td><td>BRAKE LEVERS DISC TYPE 3</td></tr>
+<tr><td>MEV078</td><td>BRAKE LEVERS DISC TYPE 4</td></tr>
+<tr><td>MEV079</td><td>BRAKE LEVERS DISC SPRINGS SET</td></tr>
+<tr><td>MEV080</td><td>FRONT DISC HOUSING PIPE 39"</td></tr>
+<tr><td>MEV081</td><td>DISC PIPE HOLDING PATTI</td></tr>
+<tr><td>MEV082</td><td>HORN SWITCH TYPE-1</td></tr>
+<tr><td>MEV083</td><td>INDICATOR SWITCH TYPE-1</td></tr>
+<tr><td>MEV084</td><td>LIGHT ON OFF SWITCH TYPE-1</td></tr>
+<tr><td>MEV085</td><td>DIMMER SWITCH TYPE-1</td></tr>
+<tr><td>MEV086</td><td>HORN SWITCH TYPE-1</td></tr>
+<tr><td>MEV087</td><td>HORN SWITCH TYPE-2</td></tr>
+<tr><td>MEV088</td><td>INDICATOR SWITCH TYPE-2</td></tr>
+<tr><td>MEV089</td><td>LIGHT ON OFF SWITCH TYPE-2 4 PIN</td></tr>
+<tr><td>MEV090</td><td>DIMMER SWITCH TYPE-2</td></tr>
+<tr><td>MEV091</td><td>HORN SWITCH TYPE-2</td></tr>
+<tr><td>MEV092</td><td>HORN SWITCH YELLOW</td></tr>
+<tr><td>MEV093</td><td>HORN SWITCH TYPE-3 (REVERSE FUNCTION)</td></tr>
+<tr><td>MEV094</td><td>LIGHT ON OFF SWITCH TYPE-2 WITH 6 PIN</td></tr>
+<tr><td>MEV095</td><td>HORN SWITCH - YELLOW</td></tr>
+<tr><td>MEV096</td><td>123 SWITCH</td></tr>
+<tr><td>MEV097</td><td>123 SWITCH - RED</td></tr>
+<tr><td>MEV098</td><td>REVERSE/HORN SWITCH</td></tr>
+<tr><td>MEV099</td><td>OPTIMA CX MODEL SWITCH WITH WIRE</td></tr>
+<tr><td>MEV100</td><td>OLA SWITCH PAD</td></tr>
+<tr><td>MEV101</td><td>COMBI SWITCH ASSY SET</td></tr>
+<tr><td>MEV102</td><td>PLAIN THROTTLE ZANXX (HERO/QUANTUM TYPE)</td></tr>
+<tr><td>MEV103</td><td>PLAIN THROTTLE (OREVA/UNIVERSAL TYPE)</td></tr>
+<tr><td>MEV104</td><td>THROTTLE SET ZANXX PHOTON TYPE (H/L)</td></tr>
+<tr><td>MEV105</td><td>THROTTLE SET (E/S - OKINOWA TYPE)</td></tr>
+<tr><td>MEV106</td><td>THROTTLE (123 BUTTON)</td></tr>
+<tr><td>MEV107</td><td>THROTTLE SET (SINGLE PUSH BUTTON)</td></tr>
+<tr><td>MEV108</td><td>THROTTLE SET (123/FR BUTTON)</td></tr>
+<tr><td>MEV109</td><td>THROTTLE SET (DOUBLE PUSH BUTTON)</td></tr>
+<tr><td>MEV110</td><td>THROTTLE SET (123/PARKING BUTTON) - STELLA/GAURA/PUREV/VESPA/COMMON</td></tr>
+<tr><td>MEV111</td><td>THROTTLE SET (123/REVERSE BUTTON) - STELLA/GAURA/PUREV/VESPA/COMMON</td></tr>
+<tr><td>MEV112</td><td>THROTTLE FOR LOADER TYPE-1</td></tr>
+<tr><td>MEV113</td><td>THROTTLE FOR LOADER TYPE-2</td></tr>
+<tr><td>MEV114</td><td>THROTTLE FOR LOADER TYPE-3</td></tr>
+<tr><td>MEV115</td><td>THROTTLE - TVS ICUBE</td></tr>
+<tr><td>MEV116</td><td>CYCLE THROTTLE TYPE 1</td></tr>
+<tr><td>MEV117</td><td>CYCLE THROTTLE TYPE 2 WITH DISPLAY AND LOCK</td></tr>
+<tr><td>MEV118</td><td>DC DC CONVERTOR 10 AMP (36-72V INTO 12V)</td></tr>
+<tr><td>MEV119</td><td>DC DC CONVERTOR 10 AMP (36-72V INTO 12V) - WATERPROOF</td></tr>
+<tr><td>MEV120</td><td>DC DC CONVERTOR 20 AMP (36-72V INTO 12V)</td></tr>
+<tr><td>MEV121</td><td>DC DC CONVERTOR 12 AMP (36-72V INTO 12V) - WATERPROOF</td></tr>
+<tr><td>MEV122</td><td>DC DC CONVERTOR 12 AMP (36-72V INTO 12V) - WATERPROOF</td></tr>
+<tr><td>MEV123</td><td>DC DC CONVERTOR 12 AMP (36-72V INTO 12V) - WATERPROOF</td></tr>
+<tr><td>MEV124</td><td>USB CHARING 5V CABLE</td></tr>
+<tr><td>MEV125</td><td>MOBILE HOLDER</td></tr>
+<tr><td>MEV126</td><td>BATTERY CONNECTOR XLR (M)</td></tr>
+<tr><td>MEV127</td><td>BATTERY CONNECTOR XLR (M) - HEAVY</td></tr>
+<tr><td>MEV128</td><td>CHARGER XLR CONNECTOR WITH WIRE</td></tr>
+<tr><td>MEV129</td><td>BATTERY CONNECTOR XLR (F) SOCKET</td></tr>
+<tr><td>MEV130</td><td>BATTERY CONNECTOR XLR (F) PLASTIC BODY WITH WIRE</td></tr>
+<tr><td>MEV131</td><td>BATTERY CONNECTOR XLR (F) PLASTIC BODY WITH WIRE FUSE WITH CAP (AMPERE)</td></tr>
+<tr><td>MEV132</td><td>IEC CONNECTOR WITH WIRE CLIP RUBBER CAP TYPE1</td></tr>
+<tr><td>MEV133</td><td>IEC CONNECTOR WITH WIRE CLIP PLASTIC CAP TYPE2</td></tr>
+<tr><td>MEV134</td><td>IEC CONNECTOR WITH WIRE CLIP CAP TYPE3 FOR HERO PHOTON</td></tr>
+<tr><td>MEV135</td><td>IEC CONNECTOR WITH WIRE CLIP CAP TYPE4</td></tr>
+<tr><td>MEV136</td><td>IEC CONNECTOR WITH WIRE CLIP CAP DOUBLE COUPLER</td></tr>
+<tr><td>MEV137</td><td>IEC CONNECTOR MALE SOCKET</td></tr>
+<tr><td>MEV138</td><td>IEC CONNECTOR FEMALE SOCKET</td></tr>
+<tr><td>MEV139</td><td>IEC CONNECTOR FEMALE SOCKET WITH HEAVY WIRE</td></tr>
+<tr><td>MEV140</td><td>LEAD ACID BATTERY CONNECTORS</td></tr>
+<tr><td>MEV141</td><td>LITHIUM SOCKET MALE WITH WIRE - 4 PIN (D-TAP)</td></tr>
+<tr><td>MEV142</td><td>LITHIUM SOCKET FEMALE - 4 PIN (D-TAP)</td></tr>
+<tr><td>MEV143</td><td>LITHIUM SOCKET MALE WITH WIRE - 6 PIN (D-TAP)</td></tr>
+<tr><td>MEV144</td><td>LITHIUM SOCKET FEMALE - 6 PIN (D-TAP)</td></tr>
+<tr><td>MEV145</td><td>CHAKORI FEMALE CONNECTOR SOCKET</td></tr>
+<tr><td>MEV146</td><td>CHAKORI MALE CONNECTOR SOCKET WITH WIRE HEAVY</td></tr>
+<tr><td>MEV147</td><td>ANDERSON CONNECTOR HEAVY QUALITY WITH WIRE</td></tr>
+<tr><td>MEV148</td><td>SB50 ANDERSON CONNECTOR WITH WIRE & CLIP</td></tr>
+<tr><td>MEV149</td><td>SB50 ANDERSON LEG WITH CLIPS</td></tr>
+<tr><td>MEV150</td><td>SB75 ANDERSON SOCKET WITH CLIPS</td></tr>
+<tr><td>MEV151</td><td>SB50 ANDERSON BACK COVER</td></tr>
+<tr><td>MEV152</td><td>SB50 ANDERSON FRONT COVER</td></tr>
+<tr><td>MEV153</td><td>BATTERY CHANGE OVE B1/B2 SWITCH</td></tr>
+<tr><td>MEV154</td><td>BATTERY CHANGE OVE B1/B2 SWITCH WITH WIRE</td></tr>
+<tr><td>MEV155</td><td>MC KIT (SMALL)</td></tr>
+<tr><td>MEV156</td><td>MC KIT (LARGE)</td></tr>
+<tr><td>MEV157</td><td>MOTOR SENSOR (3144)</td></tr>
+<tr><td>MEV158</td><td>MOTOR SENSOR (41F)</td></tr>
+<tr><td>MEV159</td><td>SENSOR PLATE WITH FUSE (HERO/TUNWAL - 41HA121-481AN6383 41HA121)</td></tr>
+<tr><td>MEV160</td><td>SENSOR PLATE (402.112-402.112-402.112)</td></tr>
+<tr><td>MEV161</td><td>SENSOR PLATE (41F.1102-41F.1102-41F.1102)</td></tr>
+<tr><td>MEV162</td><td>SENSOR PLATE WITH FUSE HERO/TUNWAL - (4601H.026-N602.941 4601H.026)</td></tr>
+<tr><td>MEV163</td><td>SENSOR PLATE (4601H.30939-N602.30743-4601H.30939)</td></tr>
+<tr><td>MEV164</td><td>SENSOR PLATE (41F.011-42.122AV-41F.011)</td></tr>
+<tr><td>MEV165</td><td>SENSOR PLATE (41F.011-42.122AV-41F.011)</td></tr>
+<tr><td>MEV166</td><td>SENSOR PLATE (41F.2418-461AN.303-41F.2418)</td></tr>
+<tr><td>MEV167</td><td>SENSOR PLATE (41F.413-461AN.333-41F.413)</td></tr>
+<tr><td>MEV168</td><td>SENSOR PLATE (41F.313-461AN.313-41F.313)</td></tr>
+<tr><td>MEV169</td><td>SENSOR PLATE (3144.8898-3144.8898.3144.8898)</td></tr>
+<tr><td>MEV170</td><td>SENSOR PLATE (41F.303-41F.303.41F.303)</td></tr>
+<tr><td>MEV171</td><td>SENSOR PLATE (41F.413-41F.413.41F.413)</td></tr>
+<tr><td>MEV172</td><td>SENSOR PLATE (3144-8549)</td></tr>
+<tr><td>MEV173</td><td>SENSOR PLATE (44E208-461AN5549-44E208)</td></tr>
+<tr><td>MEV174</td><td>SENSOR PLATE RED (41F 6213-461AN-41F 6213) - AMPERE REO</td></tr>
+<tr><td>MEV175</td><td>SENSOR PLATE (41H208-461AN5549-41H208)</td></tr>
+<tr><td>MEV176</td><td>SENSOR PLATE OKINOWA (41F6213-41F6213-41F62)</td></tr>
+<tr><td>MEV177</td><td>SENSOR PLATE WITH MOSFET (41F6213-461AN1)</td></tr>
+<tr><td>MEV178</td><td>MCB 40AMP (WHITE)</td></tr>
+<tr><td>MEV179</td><td>MCB 63AMP (WHITE)</td></tr>
+<tr><td>MEV180</td><td>MCB NUT & BOLT (1 SET)</td></tr>
+<tr><td>MEV181</td><td>HORN</td></tr>
+<tr><td>MEV182</td><td>HORN THIMMLE</td></tr>
+<tr><td>MEV183</td><td>BATTERY/MOTOR THIMMLE</td></tr>
+<tr><td>MEV184</td><td>WAGO CONNECTOR 412 (4MM)</td></tr>
+<tr><td>MEV185</td><td>WAGO CONNECTOR 612 (6MM)</td></tr>
+<tr><td>MEV186</td><td>TWO PIN JUNCTION CONNECTOR (CLIP TYPE)</td></tr>
+<tr><td>MEV187</td><td>TWO PIN JUNCTION CONNECTOR (SCREW TYPE)</td></tr>
+<tr><td>MEV188</td><td>3 PIN JUNCTION BOX</td></tr>
+<tr><td>MEV189</td><td>4 PIN JUNCTION BOX</td></tr>
+<tr><td>MEV190</td><td>5 PIN JUNCTION BOX</td></tr>
+<tr><td>MEV191</td><td>6 PIN JUNCTION BOX</td></tr>
+<tr><td>MEV192</td><td>ODOMETER/DISPLAY LOADER TYPE-1</td></tr>
+<tr><td>MEV193</td><td>ODOMETER/DISPLAY LOADER TYPE-2</td></tr>
+<tr><td>MEV194</td><td>ODOMETER/DISPLAY LOADER TYPE-3</td></tr>
+<tr><td>MEV195</td><td>ODOMETER/DISPLAY TYPE-4</td></tr>
+<tr><td>MEV196</td><td>ODOMETER/DISPLAY PUREV/VESPA TYPE</td></tr>
+<tr><td>MEV197</td><td>ODOMETER/DISPLAY OPTIMA CX MODEL</td></tr>
+<tr><td>MEV198</td><td>ODOMETER/DISPLAY OPTIMA OE MODEL</td></tr>
+<tr><td>MEV199</td><td>ODOMETER/DISPLAY DOUBLE LIGHT MODEL</td></tr>
+<tr><td>MEV200</td><td>ODOMETER/DISPLAY OKINOWA TYPE</td></tr>
+<tr><td>MEV201</td><td>ODOMETER/DISPLAY AMPERE/KINETIC TYPE</td></tr>
+<tr><td>MEV202</td><td>ODOMETER/DISPLAY BIG PUREV/VESPA</td></tr>
+<tr><td>MEV203</td><td>ODOMETER/DISPLAY AMPERE MAGNUS</td></tr>
+<tr><td>MEV204</td><td>ODOMETER/DISPLAY BENLIQ AURA</td></tr>
+<tr><td>MEV205</td><td>ODOMETER/DISPLAY OKINOWA TYPE</td></tr>
+<tr><td>MEV206</td><td>ODOMETER/DISPLAY OKAYA TYPE</td></tr>
+<tr><td>MEV207</td><td>LED COLOR METER DISPLAY</td></tr>
+<tr><td>MEV208</td><td>BATTERY PERCENTAGE CHECKING METER</td></tr>
+<tr><td>MEV209</td><td>MOTOR CABLE/WIRE COMMON</td></tr>
+<tr><td>MEV210</td><td>MOTOR CABLE/WIRE HERO OPTIMA</td></tr>
+<tr><td>MEV211</td><td>SMART/SINE WAVE CONTROLLER 48/60/72V</td></tr>
+<tr><td>MEV212</td><td>SMART/SINE WAVE CONTROLLER 48/60/72V GREEN/YELLOW/BLUE</td></tr>
+<tr><td>MEV213</td><td>SMART/SINE WAVE CONTROLLER 48/60/72V BLUE/GREEN/YELLOW</td></tr>
+<tr><td>MEV214</td><td>VOTOL PRAISE OKINOWA CONTROLLER 35A - 72V</td></tr>
+<tr><td>MEV215</td><td>SMART CONTROLLER HARNESS WIRE</td></tr>
+<tr><td>MEV216</td><td>CONTROLLER FOR HERO LOW SPEED 48V/60V - 19A (NYX/OPTIMA/FLASH)</td></tr>
+<tr><td>MEV217</td><td>CONTROLLER FOR HERO HIGH SPEED 48V/60V - 35A (NYX/OPTIMA/FLASH)</td></tr>
+<tr><td>MEV218</td><td>CONTROLLER FOR HERO HIGH SPEED WITH CRUISE CONTROL 48V/60V - 35A (NYX/OPTIMA/FLASH)</td></tr>
+<tr><td>MEV219</td><td>CONTROLLER FOR HERO HIGH SPEED 72V - 26A (PHOTON)</td></tr>
+<tr><td>MEV220</td><td>COMMON TUBE/BRUSH CONTROLLER 48V/60V 33AMP</td></tr>
+<tr><td>MEV221</td><td>CONTROLLER MOSFET UNIVERSAL</td></tr>
+<tr><td>MEV222</td><td>SIDE MIRROR SET (LEFT & RIGHT) - OVAL MODEL</td></tr>
+<tr><td>MEV223</td><td>SIDE MIRROR SET (LEFT & RIGHT) - FANCY MODEL</td></tr>
+<tr><td>MEV224</td><td>SIDE MIRROR SET (LEFT & RIGHT) - FANCY MODEL WITH BIG NUTS</td></tr>
+<tr><td>MEV225</td><td>SIDE MIRROR SET (LEFT & RIGHT) - ROUND MODEL</td></tr>
+<tr><td>MEV226</td><td>SIDE MIRROR SET (LEFT & RIGHT) - CHROME ROUND MODEL</td></tr>
+<tr><td>MEV227</td><td>BEARING SIZE 6004 2RS</td></tr>
+<tr><td>MEV228</td><td>BEARING SIZE 6005 2RS</td></tr>
+<tr><td>MEV229</td><td>BEARING SIZE 6200 2RS</td></tr>
+<tr><td>MEV230</td><td>BEARING SIZE 6201 2RS</td></tr>
+<tr><td>MEV231</td><td>BEARING SIZE 6202 2RS</td></tr>
+<tr><td>MEV232</td><td>BEARING SIZE 6203 2RS</td></tr>
+<tr><td>MEV233</td><td>BEARING SIZE 6203 42 2RS</td></tr>
+<tr><td>MEV234</td><td>BEARING SIZE 6204 2RS</td></tr>
+<tr><td>MEV235</td><td>BEARING SIZE 6204 22 2RS</td></tr>
+<tr><td>MEV236</td><td>BEARING SIZE 6301 2RS</td></tr>
+<tr><td>MEV237</td><td>BEARING SIZE 6302 2RS - ATHER</td></tr>
+<tr><td>MEV238</td><td>SWING ARM BUSH TYPE 1</td></tr>
+<tr><td>MEV239</td><td>SWING ARM BUSH TYPE 2</td></tr>
+<tr><td>MEV240</td><td>SWING ARM BUSH TYPE 3</td></tr>
+<tr><td>MEV241</td><td>RUST SPRAY (400 ML)</td></tr>
+<tr><td>MEV242</td><td>DISC OIL</td></tr>
+<tr><td>MEV243</td><td>FORK OIL</td></tr>
+<tr><td>MEV244</td><td>REAR SHOCKER HEAVY DUTY</td></tr>
+<tr><td>MEV245</td><td>REAR SHOCKER SET DOUBLE SPRING</td></tr>
+<tr><td>MEV246</td><td>REAR SHOCKER SET HERO TYPE</td></tr>
+<tr><td>MEV247</td><td>REAR SHOCKER SET UNIVERSAL TYPE</td></tr>
+<tr><td>MEV248</td><td>REAR SHOCKER SET HEAVY BLACK</td></tr>
+<tr><td>MEV249</td><td>REAR SHOCKER SET OPTIMA/FLASH OLD</td></tr>
+<tr><td>MEV250</td><td>FRONT SHOCKER SET FOR HERO OPTIMA</td></tr>
+<tr><td>MEV251</td><td>FRONT SHOCKER SET FOR NYX OLD MODEL</td></tr>
+<tr><td>MEV252</td><td>FRONT SHOCKER SET FOR NYX NEW MODEL</td></tr>
+<tr><td>MEV253</td><td>FRONT SHOCKER SET FOR LOADER MODEL</td></tr>
+<tr><td>MEV254</td><td>FRONT SHOCKER SET FOR PUREV/VESPA MODEL (27MM)</td></tr>
+<tr><td>MEV255</td><td>T-HANDLE HERO NYX</td></tr>
+<tr><td>MEV256</td><td>T-HANDLE HERO OPTIMA</td></tr>
+<tr><td>MEV257</td><td>T-HANDLE PUREV/VESPA 18INCH</td></tr>
+<tr><td>MEV258</td><td>T-HANDLE OKINOWA R30</td></tr>
+<tr><td>MEV259</td><td>T-HANDLE BENLIQ</td></tr>
+<tr><td>MEV260</td><td>REAR SHOCKER OIL SEAL (10-28-13.5)</td></tr>
+<tr><td>MEV261</td><td>FRONT SHOCKER OIL SEAL (25-37-10.5)</td></tr>
+<tr><td>MEV262</td><td>FRONT SHOCKER OIL SEAL (26-37-10.5)</td></tr>
+<tr><td>MEV263</td><td>FRONT SHOCKER OIL SEAL (27-37-7.8) - HERO OPTIMA NEW</td></tr>
+<tr><td>MEV264</td><td>FRONT SHOCKER OIL SEAL (27-37-10.5) - HERO OPTIMA</td></tr>
+<tr><td>MEV265</td><td>FRONT SHOCKER OIL SEAL (30-40.5-10.5) - BGUASS</td></tr>
+<tr><td>MEV266</td><td>FRONT SHOCKER OIL SEAL (31-43-10.5) - OKINOWA RIDGE</td></tr>
+<tr><td>MEV267</td><td>FRONT SHOCKER OIL SEAL (33-46-10.8) - HERO NYX/PHOTON</td></tr>
+<tr><td>MEV268</td><td>MOTOR SEAL (20-28-7/9)</td></tr>
+<tr><td>MEV269</td><td>MOTOR SEAL (20.32.7/9)</td></tr>
+<tr><td>MEV270</td><td>MOTOR SEAL (20-35-7/9)</td></tr>
+<tr><td>MEV271</td><td>MOTOR SEAL (20-42-7)</td></tr>
+<tr><td>MEV272</td><td>OLA FAN BELT</td></tr>
+<tr><td>MEV273</td><td>ATHER FAN BELT</td></tr>
+<tr><td>MEV274</td><td>FLASHER</td></tr>
+<tr><td>MEV275</td><td>BUZZER</td></tr>
+<tr><td>MEV276</td><td>FLASHER WITH BUZZER 3 PIN WITH WIRE</td></tr>
+<tr><td>MEV277</td><td>FLASHER WITH BUZZER 2 PIN</td></tr>
+<tr><td>MEV278</td><td>FLASHER WITH BUZZER 3 PIN</td></tr>
+<tr><td>MEV279</td><td>USB FLASHER 3PIN</td></tr>
+<tr><td>MEV280</td><td>SIDE STAND SPRING COMMON</td></tr>
+<tr><td>MEV281</td><td>MAIN STAND SPRING COMMON</td></tr>
+<tr><td>MEV282</td><td>SIDE STAND SPRING HERO TYPE</td></tr>
+<tr><td>MEV283</td><td>SIDE STAND COMMON</td></tr>
+<tr><td>MEV284</td><td>SIDE STAND NYX</td></tr>
+<tr><td>MEV285</td><td>SIDE STAND BOLT/NUT COMMON</td></tr>
+<tr><td>MEV286</td><td>STAND RUBBER ROUND TYPE</td></tr>
+<tr><td>MEV287</td><td>STAND RUBBER SQUARE TYPE</td></tr>
+<tr><td>MEV288</td><td>SIDE STAND SENSOR</td></tr>
+<tr><td>MEV289</td><td>HANDLE T-NUT AND BOLT</td></tr>
+<tr><td>MEV290</td><td>FRONT AXCEL</td></tr>
+<tr><td>MEV291</td><td>CONE SET COMMON (HEAVY)</td></tr>
+<tr><td>MEV292</td><td>CONE SET LOADER TYPE</td></tr>
+<tr><td>MEV293</td><td>CONE SET HERO TYPE</td></tr>
+<tr><td>MEV294</td><td>CONE SET NEW TYPE</td></tr>
+<tr><td>MEV295</td><td>MOTOR BOLT & NUT</td></tr>
+<tr><td>MEV296</td><td>MOTOR SCREW</td></tr>
+<tr><td>MEV297</td><td>HANDLE TEE NUT WARSHEL</td></tr>
+<tr><td>MEV298</td><td>LIGHT HOLDER (NYX)</td></tr>
+<tr><td>MEV299</td><td>LIGHT HOLDER (OPTIMA/PHOTON)</td></tr>
+<tr><td>MEV300</td><td>TAIL LIGHT HOLDER (OPTIMA/PHOTON)</td></tr>
+<tr><td>MEV301</td><td>TAIL LIGHT HOLDER WITH INDICATOR - UNIVERSAL</td></tr>
+<tr><td>MEV302</td><td>TAIL LIGHT HOLDER - UNIVERSAL</td></tr>
+<tr><td>MEV303</td><td>INDICATOR HOLDER - UNIVERSAL</td></tr>
+<tr><td>MEV304</td><td>TESTING DEVICE</td></tr>
+<tr><td>MEV305</td><td>HL BULB LED (CHIP TYPE)</td></tr>
+<tr><td>MEV306</td><td>HEAD LIGHT BULB (HALOGEN)</td></tr>
+<tr><td>MEV307</td><td>HEAD LIGHT BULB (LED UNIVERSAL)</td></tr>
+<tr><td>MEV308</td><td>HEAD LIGHT BULB (3 PIN TYPE)</td></tr>
+<tr><td>MEV309</td><td>LED PROJECTOR LENS TYPE</td></tr>
+<tr><td>MEV310</td><td>LED OKINAWA R30 TYPE</td></tr>
+<tr><td>MEV311</td><td>BACK LIGHT BULB (TAIL LAMP)</td></tr>
+<tr><td>MEV312</td><td>INDICATOR BULB CAPSULE - COMMON</td></tr>
+<tr><td>MEV313</td><td>INDICATOR BULB CAPSULE - YELLOW</td></tr>
+<tr><td>MEV314</td><td>INDICATOR BULB ROUND - YELLOW</td></tr>
+<tr><td>MEV315</td><td>BOARD UV LIGHT</td></tr>
+<tr><td>MEV316</td><td>HERO NYX TAIL LIGHT ASSY</td></tr>
+<tr><td>MEV317</td><td>HERO NYX HEADLIGHT LIGHT ASSY</td></tr>
+<tr><td>MEV318</td><td>FRONT LOADER HEADLIGHT</td></tr>
+<tr><td>MEV319</td><td>BACK LOADER HEADLIGHT</td></tr>
+<tr><td>MEV320</td><td>INDICATOR LIGHTS LH+RH SET (BGUASS)</td></tr>
+<tr><td>MEV321</td><td>DOUBLE LIGHT MODEL/TUNWAL/JOY</td></tr>
+<tr><td>MEV322</td><td>FRONT LIGHT AMPERE TYPE</td></tr>
+<tr><td>MEV323</td><td>LIGHT AMPERE/OKINOWA TYPE</td></tr>
+<tr><td>MEV324</td><td>ANTI THEFT ALARM</td></tr>
+<tr><td>MEV325</td><td>LOCK SET (HERO FLASH/NYX)</td></tr>
+<tr><td>MEV326</td><td>LOCK SET (HERO OPTIMA)</td></tr>
+<tr><td>MEV327</td><td>LOCK SET (HERO PHOTON)</td></tr>
+<tr><td>MEV328</td><td>LOCK SET (HERO ATRIA)</td></tr>
+<tr><td>MEV329</td><td>LOCK SET BENLIQ TYPE (AURA)</td></tr>
+<tr><td>MEV330</td><td>LOCK SET BATTRE (STORIE)</td></tr>
+<tr><td>MEV331</td><td>LOCKSET - AMPERE/GEMOPAI</td></tr>
+<tr><td>MEV332</td><td>SINGLE DIGI LOCK</td></tr>
+<tr><td>MEV333</td><td>LOADER LOCK SET SINGLE LOCK</td></tr>
+<tr><td>MEV334</td><td>LOADER LOCK FULL SET</td></tr>
+<tr><td>MEV335</td><td>BATTRE LOVE/AMPERE LOCKSET MAGNETIC TYPE</td></tr>
+<tr><td>MEV336</td><td>PUREV/VESPA LOCKSET</td></tr>
+<tr><td>MEV337</td><td>OREVA LOCKSET</td></tr>
+<tr><td>MEV338</td><td>LOCKSET 17-27MM</td></tr>
+<tr><td>MEV339</td><td>LOCKSET 27-37MM</td></tr>
+<tr><td>MEV340</td><td>LOCKSET 37MM</td></tr>
+<tr><td>MEV341</td><td>LOCKSET 37-47MM</td></tr>
+<tr><td>MEV342</td><td>LOCKSET 47MM</td></tr>
+<tr><td>MEV343</td><td>LOCKSET 55MM</td></tr>
+<tr><td>MEV344</td><td>TUBELESS TYRE (3.00-10) - CEAT</td></tr>
+<tr><td>MEV345</td><td>TUBELESS TYRE (90.90.12) - CEAT</td></tr>
+<tr><td>MEV346</td><td>ALLOY DISC TYPE RIM 10"INCH FOR COMMON VEHICLES</td></tr>
+<tr><td>MEV347</td><td>RIM DRUM TYPE 12"INCH FOR HERO OPTIMA</td></tr>
+<tr><td>MEV348</td><td>FRONT/REAR DISC PLATE 3MM 10"INCH</td></tr>
+<tr><td>MEV349</td><td>FRONT/REAR DISC PLATE 3MM 12"INCH</td></tr>
+<tr><td>MEV350</td><td>TYRE NOZZLE FRONT</td></tr>
+<tr><td>MEV351</td><td>TYRE NOZZLE BACK (NYX/COMMON) TYPE70</td></tr>
+<tr><td>MEV352</td><td>TYRE NOZZLE BACK (OPTIMA/COMMON) TYPE72</td></tr>
+<tr><td>MEV353</td><td>BODY NOSE CLIPS</td></tr>
+<tr><td>MEV354</td><td>FUSE 5AMP - BIG</td></tr>
+<tr><td>MEV355</td><td>FUSE 5AMP - SMALL</td></tr>
+<tr><td>MEV356</td><td>FUSE 10AMP - BIG</td></tr>
+<tr><td>MEV357</td><td>FUSE 10AMP - SMALL</td></tr>
+<tr><td>MEV358</td><td>FUSE 15AMP - BIG</td></tr>
+<tr><td>MEV359</td><td>FUSE 15AMP - SMALL</td></tr>
+<tr><td>MEV360</td><td>FUSE 40AMP</td></tr>
+<tr><td>MEV361</td><td>2 PIN COUPLER MALE & FEMALE</td></tr>
+<tr><td>MEV362</td><td>3 PIN COUPLER MALE & FEMALE</td></tr>
+<tr><td>MEV363</td><td>4 PIN COUPLER MALE & FEMALE</td></tr>
+<tr><td>MEV364</td><td>6 PIN COUPLER MALE & FEMALE</td></tr>
+<tr><td>MEV365</td><td>9 PIN COUPLER MALE & FEMALE</td></tr>
+<tr><td>MEV366</td><td>COUPLER PIN</td></tr>
+<tr><td>MEV367</td><td>TAGS LARGE (FOR CABLE TIE-300MM)</td></tr>
+<tr><td>MEV368</td><td>TAGS SMALL (FOR CABLE TIE-150MM)</td></tr>
+<tr><td>MEV369</td><td>GLUE STICK</td></tr>
+<tr><td>MEV370</td><td>INSTALLATION TAP</td></tr>
+<tr><td>MEV371</td><td>CONE - BALL RACER HEAVY (METAL)</td></tr>
+<tr><td>MEV372</td><td>CONE - BALL RACER HEAVY (PLASTIC)</td></tr>
+<tr><td>MEV373</td><td>12V 5 PIN RELAY - BLACK COMMON</td></tr>
+<tr><td>MEV374</td><td>12V 5 PIN RELAY - BLACK HEAVY</td></tr>
+<tr><td>MEV375</td><td>12V 5 PIN RELAY - GREY HEAVY</td></tr>
+<tr><td>MEV376</td><td>GREEN NUMBER PLATES (PLASTIC FOR BACK)</td></tr>
+<tr><td>MEV377</td><td>GREEN NUMBER PLATES (PLASTIC SET FRONT & BACK)</td></tr>
+<tr><td>MEV378</td><td>NUMBER PLATE WITH REFLECTOR - OLA TYPE</td></tr>
+<tr><td>MEV379</td><td>SEAT LATCH (SMALL)</td></tr>
+<tr><td>MEV380</td><td>SEAT LATCH VESPA TYPE</td></tr>
+<tr><td>MEV381</td><td>SEAT LATCH (BIG 8MM)</td></tr>
+<tr><td>MEV382</td><td>SEAT LATCH (SMALL 7MM)</td></tr>
+<tr><td>MEV383</td><td>SEAT HOOK</td></tr>
+<tr><td>MEV384</td><td>BAG HOOK - OPTIMA</td></tr>
+<tr><td>MEV385</td><td>BAG HOOK - NYX</td></tr>
+<tr><td>MEV386</td><td>BAG HOOK - UNIVERSAL BIG</td></tr>
+<tr><td>MEV387</td><td>BAG HOOK - UNIVERSAL SMALL</td></tr>
+<tr><td>MEV388</td><td>BAG HOOK WITH SPRING</td></tr>
+<tr><td>MEV389</td><td>FOOTREST BOTH SIDE ALUMINIUM SET - SILVER</td></tr>
+<tr><td>MEV390</td><td>FOOTREST BOTH SIDE ALUMINIUM SET - BLACK</td></tr>
+<tr><td>MEV391</td><td>FOOTREST BOTH SIDE SET - BLACK ABS</td></tr>
+<tr><td>MEV392</td><td>FOOTREST BOTH SIDE SET - RUBBER TYPE</td></tr>
+<tr><td>MEV393</td><td>FOOTREST PUREV/VESPA CHROME TYPE</td></tr>
+<tr><td>MEV394</td><td>OLA FOOTREST</td></tr>
+<tr><td>MEV395</td><td>LADIES FOOTREST - UNIVERSAL</td></tr>
+<tr><td>MEV396</td><td>OLA LADIES FOOTREST</td></tr>
+<tr><td>MEV397</td><td>BACK REST TYPE1</td></tr>
+<tr><td>MEV398</td><td>BACK REST TYPE2</td></tr>
+<tr><td>MEV399</td><td>BACK REST SILVER FOR PUREV/VESPA - GREY</td></tr>
+<tr><td>MEV400</td><td>BACK REST SILVER FOR PUREV/VESPA - BLACK</td></tr>
+<tr><td>MEV401</td><td>SWING ARM BODY NYX</td></tr>
+<tr><td>MEV402</td><td>SWING ARM BODY JHULA UNIVERSAL</td></tr>
+<tr><td>MEV403</td><td>HERO NYX MUDGUARD - BLACK</td></tr>
+<tr><td>MEV404</td><td>HERO NYX MUDGUARD - SILVER</td></tr>
+<tr><td>MEV405</td><td>HERO NYX SIDE LOWER PANELS LH+RH - SILVER</td></tr>
+<tr><td>MEV406</td><td>HERO NYX SIDE LOWER PANELS LH+RH - BLACK</td></tr>
+<tr><td>MEV407</td><td>HERO NYX HEADLIGHT HOUSING - BLACK</td></tr>
+<tr><td>MEV408</td><td>HERO NYX HEADLIGHT HOUSING - SILVER</td></tr>
+<tr><td>MEV409</td><td>HERO NYX HANDLE BAR COVER</td></tr>
+<tr><td>MEV410</td><td>HERO NYX LOWER WINDSHIELD - BLACK</td></tr>
+<tr><td>MEV411</td><td>HERO NYX LOWER WINDSHIELD - SILVER</td></tr>
+<tr><td>MEV412</td><td>HERO NYX SIDE COVER PANELS LH+RH - BLACK/SILVER</td></tr>
+<tr><td>MEV413</td><td>HERO NYX CENTRE WINDSHIELD - BLACK</td></tr>
+<tr><td>MEV414</td><td>HERO NYX CENTRE WINDSHIELD - SILVER</td></tr>
+<tr><td>MEV415</td><td>HERO NYX SWING ARM COVER LH+RH - BLACK/SILVER</td></tr>
+<tr><td>MEV416</td><td>HERO OPTIMA MUDGUARD BRACKET</td></tr>
+<tr><td>MEV417</td><td>HERO OPTIMA MUDGUARD - BLUE</td></tr>
+<tr><td>MEV418</td><td>HERO OPTIMA MUDGUARD - WHITE</td></tr>
+<tr><td>MEV419</td><td>HERO OPTIMA MUDGUARD - RED</td></tr>
+<tr><td>MEV420</td><td>HERO OPTIMA MUDGUARD - GREY</td></tr>
+<tr><td>MEV421</td><td>HERO OPTIMA HEADLIGHT HOUSING - BLUE</td></tr>
+<tr><td>MEV422</td><td>HERO OPTIMA HANDLE BAR COVER - BLUE</td></tr>
+<tr><td>MEV423</td><td>HERO OPTIMA HEADLIGHT HOUSING - GREY</td></tr>
+<tr><td>MEV424</td><td>HERO OPTIMA HANDLE BAR COVER - GREY</td></tr>
+<tr><td>MEV425</td><td>HERO OPTIMA HEADLIGHT HOUSING - WHITE</td></tr>
+<tr><td>MEV426</td><td>HERO OPTIMA HANDLE BAR COVER - WHITE</td></tr>
+<tr><td>MEV427</td><td>HERO OPTIMA HEADLIGHT HOUSING - RED</td></tr>
+<tr><td>MEV428</td><td>HERO OPTIMA HANDLE BAR COVER - RED</td></tr>
+<tr><td>MEV429</td><td>HERO OPTIMA LOWER WINDSHIELD - BLUE</td></tr>
+<tr><td>MEV430</td><td>HERO OPTIMA LOWER WINDSHIELD - RED</td></tr>
+<tr><td>MEV431</td><td>HERO OPTIMA LOWER WINDSHIELD - GREY</td></tr>
+<tr><td>MEV432</td><td>HERO OPTIMA LOWER WINDSHIELD - WHITE</td></tr>
+<tr><td>MEV433</td><td>HERO OPTIMA CENTRE WINDSHIELD - BLUE</td></tr>
+<tr><td>MEV434</td><td>HERO OPTIMA CENTRE WINDSHIELD - WHITE</td></tr>
+<tr><td>MEV435</td><td>HERO OPTIMA CENTRE WINDSHIELD - RED</td></tr>
+<tr><td>MEV436</td><td>HERO OPTIMA CENTRE WINDSHIELD - GREY</td></tr>
+<tr><td>MEV437</td><td>HERO OPTIMA SIDE LOWER PANELS LH+RH - BLUE</td></tr>
+<tr><td>MEV438</td><td>HERO OPTIMA SIDE LOWER PANELS LH+RH - RED</td></tr>
+<tr><td>MEV439</td><td>HERO OPTIMA SIDE LOWER PANELS LH+RH - GREY</td></tr>
+<tr><td>MEV440</td><td>HERO OPTIMA SIDE LOWER PANELS LH+RH - WHITE</td></tr>
+<tr><td>MEV441</td><td>HERO OPTIMA SIDE PANELS LH+RH - BLUE</td></tr>
+<tr><td>MEV442</td><td>HERO OPTIMA SIDE PANELS LH+RH - RED</td></tr>
+<tr><td>MEV443</td><td>HERO OPTIMA SIDE PANELS LH+RH - GREY</td></tr>
+<tr><td>MEV444</td><td>HERO OPTIMA SIDE PANELS LH+RH - WHITE</td></tr>
+<tr><td>MEV445</td><td>HERO OPTIMA TAIL LIGHT COVER - BLUE</td></tr>
+<tr><td>MEV446</td><td>HERO OPTIMA TAIL LIGHT COVER - GREY</td></tr>
+<tr><td>MEV447</td><td>HERO OPTIMA TAIL LIGHT PANEL - BLUE</td></tr>
+<tr><td>MEV448</td><td>HERO OPTIMA TAIL LIGHT PANEL - GREY</td></tr>
+<tr><td>MEV449</td><td>HERO OPTIMA SWING ARM LH+RH - BLUE</td></tr>
+<tr><td>MEV450</td><td>HERO OPTIMA SWING ARM LH+RH - GREY</td></tr>
+<tr><td>MEV451</td><td>HERO OPTIMA GC UPPER BODY</td></tr>
+<tr><td>MEV452</td><td>HERO OPTIMA GC LOWER BODY</td></tr>
+<tr><td>MEV453</td><td>HERO NYX GC BODY BIG</td></tr>
+<tr><td>MEV454</td><td>HERO NYX GC BODY SMALL</td></tr>
+<tr><td>MEV455</td><td>OPTIMA DIGGI BUCKET</td></tr>
+<tr><td>MEV456</td><td>COMMON DIGGI BUCKET</td></tr>
+<tr><td>MEV457</td><td>HEADLIGHT HOUSING & HANDLE BAR COVER FOR PUREV/VESPA - RED</td></tr>
+<tr><td>MEV458</td><td>HEADLIGHT HOUSING & HANDLE BAR COVER FOR PUREV/VESPA - GREY</td></tr>
+<tr><td>MEV459</td><td>HEADLIGHT HOUSING & HANDLE BAR COVER FOR PUREV/VESPA - PURPLE</td></tr>
+<tr><td>MEV460</td><td>MUDGUARD FOR PUREV/VESPA - RED</td></tr>
+<tr><td>MEV461</td><td>MUDGUARD FOR PUREV/VESPA - GREY</td></tr>
+<tr><td>MEV462</td><td>MUDGUARD FOR PUREV/VESPA - PURPLE</td></tr>
+<tr><td>MEV463</td><td>HEADLIGHT HOUSING AMPERE MAGNUS - RED</td></tr>
+<tr><td>MEV464</td><td>METER COVER AMPERE MAGNUS - RED</td></tr>
+<tr><td>MEV465</td><td>HEADLIGHT HOUSING AMPERE MAGNUS - BLACK</td></tr>
+<tr><td>MEV466</td><td>METER COVER AMPERE MAGNUS - BLACK</td></tr>
+<tr><td>MEV467</td><td>HEADLIGHT HOUSING AMPERE MAGNUS - WHITE</td></tr>
+<tr><td>MEV468</td><td>METER COVER AMPERE MAGNUS - WHITE</td></tr>
+<tr><td>MEV469</td><td>FRONT NOSE AMPERE MAGNUS - RED</td></tr>
+<tr><td>MEV470</td><td>FRONT NOSE AMPERE MAGNUS - BLACK</td></tr>
+<tr><td>MEV471</td><td>FRONT NOSE AMPERE MAGNUS - WHITE</td></tr>
+<tr><td>MEV472</td><td>AMPERE MAGNUS MUDGUARD - RED</td></tr>
+<tr><td>MEV473</td><td>AMPERE MAGNUS MUDGUARD - BLACK</td></tr>
+<tr><td>MEV474</td><td>AMPERE MAGNUS MUDGUARD - WHITE</td></tr>
+<tr><td>MEV475</td><td>AMPERE MAGNUS SWING ARM LH+RH</td></tr>
+<tr><td>MEV476</td><td>REAR FENDER - COMMON</td></tr>
+<tr><td>MEV477</td><td>FRONT MUDGUARD (COLOR: RED, BLACK & WHITE AVAILABLE)</td></tr>
+<tr><td>MEV478</td><td>MOTOR/SWING ARM COVER</td></tr>
+<tr><td>MEV479</td><td>INNER FENDER</td></tr>
+<tr><td>MEV480</td><td>HUB MOTOR DRUM TYPE 550W FOR HERO NYX 10"INCH</td></tr>
+<tr><td>MEV481</td><td>HUB MOTOR DRUM TYPE 550W FOR HERO OPTIMA 12"INCH</td></tr>
+<tr><td>MEV482</td><td>HUB MOTOR DRUM TYPE 250W FOR HERO OPTIMA 12"INCH</td></tr>
+<tr><td>MEV483</td><td>HUB MOTOR DRUM TYPE 550W FOR HERO OPTIMA 12"INCH</td></tr>
+<tr><td>MEV484</td><td>OPTIMA MAGNET CENTRE RIM WITH 10 HOLES</td></tr>
+<tr><td>MEV485</td><td>OPTIMA MAGNET CENTRE RIM WITH 12 HOLES</td></tr>
+<tr><td>MEV486</td><td>HUB MOTOR DRUM TYPE 850W FOR COMMON VEHICLES 10"INCH</td></tr>
+<tr><td>MEV487</td><td>HUB MOTOR DISC TYPE 850W FOR COMMON VEHICLES 10"INCH</td></tr>
+<tr><td>MEV488</td><td>HUB MOTOR DRUM TYPE 1000W FOR COMMON VEHICLES 10"INCH</td></tr>
+<tr><td>MEV489</td><td>HUB MOTOR DISC TYPE 1000W FOR COMMON VEHICLES 10"INCH</td></tr>
+<tr><td>MEV490</td><td>HUB MOTOR DRUM TYPE 1000W FOR BENLIQ 10"INCH</td></tr>
+<tr><td>MEV491</td><td>HUB MOTOR DRUM TYPE 1200W FOR COMMON VEHICLES 10"INCH</td></tr>
+<tr><td>MEV492</td><td>HUB MOTOR DISC TYPE 1200W FOR COMMON VEHICLES 10"INCH</td></tr>
+<tr><td>MEV493</td><td>HUB MOTOR DRUM TYPE 1200W FOR COMMON VEHICLES 12"INCH</td></tr>
+<tr><td>MEV494</td><td>HUB MOTOR DISC TYPE 1200W FOR COMMON VEHICLES 12"INCH</td></tr>
+<tr><td>MEV495</td><td>HUB MOTOR DISC TYPE 1200W FOR COMMON VEHICLES 17"INCH</td></tr>
+<tr><td>MEV496</td><td>HUB MOTOR DRUM TYPE 1500W FOR COMMON VEHICLES 12"INCH</td></tr>
+<tr><td>MEV497</td><td>HUB MOTOR DISC TYPE 1500W FOR COMMON VEHICLES 12"INCH</td></tr>
+<tr><td>MEV498</td><td>HUB MOTOR DRUM TYPE 2000W FOR COMMON VEHICLES 12"INCH</td></tr>
+<tr><td>MEV499</td><td>HUB MOTOR DISC TYPE 2000W FOR COMMON VEHICLES 12"INCH</td></tr>
+<tr><td>MEV500</td><td>LITHIUM-ION CHARGER FOR E-SCOOTER 54V 6AMP WITH XLR CONNECTOR (METAL BODY) - WITH 6 MONTHS WARRANTY FOR THE CHARGER</td></tr>
+<tr><td>MEV501</td><td>LITHIUM-ION CHARGER FOR E-SCOOTER 58V 6AMP WITH XLR CONNECTOR (METAL BODY) - WITH 6 MONTHS WARRANTY FOR THE CHARGER</td></tr>
+<tr><td>MEV502</td><td>LITHIUM-ION CHARGER FOR E-SCOOTER 84V 6AMP WITH IEC CONNECTOR (METAL BODY) - WITH 6 MONTHS WARRANTY FOR THE CHARGER</td></tr>
+<tr><td>MEV503</td><td>LITHIUM-ION CHARGER FOR E-CYCLE 42V 3AMP WITH IEC CONNECTOR (PLASTIC BODY/METAL BODY) - WITH 6 MONTHS WARRANTY FOR THE CHARGER</td></tr>
+<tr><td>MEV504</td><td>HERO NYX/JMT EV FIBRE BODY PARTS</td></tr>
+<tr><td>MEV505</td><td>HERO OPTIMA EV FIBRE BODY PARTS</td></tr>
+<tr><td>MEV506</td><td>GEMOPAI FIBRE BODY PARTS (COMING SOON)</td></tr>
+<tr><td>MEV507</td><td>OKINOWA FIBRE BODY PARTS (COMING SOON)</td></tr>
+<tr><td>MEV508</td><td>PUREV/VESPA FIBRE BODY PARTS (COMING SOON)</td></tr>
+<tr><td>MEV509</td><td>PUREV/VESPA FIBRE BODY PARTS EPLUTO (COMING SOON)</td></tr>
+<tr><td>MEV510</td><td>AMPERE EV FIBRE BODY PARTS (COMING SOON)</td></tr>
+<tr><td>MEV511</td><td>DOUBLIGHT FIBRE BODY PARTS (COMING SOON)</td></tr>
+<tr><td>MEV512</td><td>LITHIUM-ION BATTERIES 2 WHEELERS WITH 2+1 YEAR WARRANTY</td></tr>
+<tr><td>MEV513</td><td>SOFTPACK/HAILONG CASING BATTERIES FOR ELECTRIC CYCLES</td></tr>
+
+
+</tbody>
+
+</table>
+
+
+<footer>
+
+<p>Minzen EV Solutions</p>
+<p>Email: support@minzen.com</p>
+
+</footer>
+
+
+
+<script>
+
+function searchTable() {
+
+var input = document.getElementById("search");
+var filter = input.value.toUpperCase();
+var table = document.getElementById("partsTable");
+var tr = table.getElementsByTagName("tr");
+
+for (var i = 0; i < tr.length; i++) {
+
+var td = tr[i].getElementsByTagName("td")[1];
+
+if (td) {
+
+var txtValue = td.textContent || td.innerText;
+
+if (txtValue.toUpperCase().indexOf(filter) > -1) {
+
+tr[i].style.display = "";
+
+}
+
+else {
+
+tr[i].style.display = "none";
+
+}
+
+}
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
